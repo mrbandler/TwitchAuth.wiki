@@ -18,6 +18,17 @@ Let's create the Actor and add the component to it.
 
 ![AddComponent](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/usage/AddComponent.png)
 
+## Twitch Auth Component Properties
+
+There are two properties on the component. 
+
+1. Twitch application *Client ID* that will be needed to communicate to the Twitch API
+2. Flag, whether the authentication is verified every time the user start the game.
+
+![ComponentProperties](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/usage/ComponentProperties.png)
+
+> **NOTE:** Please read the wiki page [*Twitch Developer Account*](https://github.com/mrbandler/TwitchAuth/wiki/Usage---Twitch-Developer-Account) on how to retrieve your *Client ID*.
+
 ## Twitch Auth Component Events
 
 Before we start implementing the actual blueprint let's create the needed events that the component provides for us.
