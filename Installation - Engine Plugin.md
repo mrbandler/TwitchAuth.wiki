@@ -16,10 +16,10 @@ Simply move the extracted files from the downloaded release into the above menti
 
 Once the plugin is in the correct plugin folder the engine will automatically recognize the new plugin on startup.
 
-![NewPlugin](.\images\installation\NewPlugin.png)
+![NewPlugin](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/installation/NewPlugin.png)
 
 Click on "*Manage Plugins...*" and enable it.
 
-![EnablePlugin](.\images\installation\EnablePlugin.png)
+![EnablePlugin](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/installation/EnablePlugin.png)
 
 That's it now you're all set and can start using it.
