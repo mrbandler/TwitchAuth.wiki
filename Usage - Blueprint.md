@@ -1,3 +1,11 @@
+## Plugin Content
+
+There are two examples included in the content of the plugin. There you can get you hands wet without re-drawing the blueprints below.
+
+To access the content you just have to enable *Show Plugin Content* in the Content Browser.
+
+![PluginContent](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/usage/PluginContent.png)
+
 ## In-Game Web Browser Setup
 
 To use the plugin we need a web browser to display the Twitch authentication page.
@@ -86,11 +94,3 @@ On User Authenticated we can check if the authentication went through successful
 On User Subscribed To Channel we can now process to continue the game, in the given case we just printed a message.
 
 ![OnUserSubscribedToChannel](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/usage/OnUserSubscribedToChannel.png)
-
-## Plugin Content
-
-There are two examples included in the content of the plugin. There you can get you hands wet without re-drawing the blueprints above.
-
-To access the content you just have to enable *Show Plugin Content* in the Content Browser.
-
-![PluginContent](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/usage/PluginContent.png)
