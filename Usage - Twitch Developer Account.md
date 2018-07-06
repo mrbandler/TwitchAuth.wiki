@@ -12,7 +12,7 @@ Next register a new application:
 
 ![TwitchDevRegisterApp](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/usage/TwitchDevRegisterApp.png)
 
-> **NOTE:** It is important to enter the *https://localhost* address in the OAuth Redirect URI, otherwise it will not work.
+> **NOTE:** It is important to enter the *http://localhost* address in the OAuth Redirect URI, otherwise it will not work.
 
 After the application is registered you will be taken to the *Manage Application* page, here we can find the **Client ID** we need.
 
