@@ -4,6 +4,13 @@ To use the `TwitchAuthComponent` in C++ we also needed to setup the a Blueprint 
 
 > As the setup is explained in the [Blueprint Usage Page](https://github.com/mrbandler/TwitchAuth/wiki/Usage---Blueprint) please head there and read it.
 
+## Browser Cache
+
+While testing and implementing your Twitch authentication within your game you are likely to test with different Twitch accounts, as the web browser used within UE4 autmatically caches the previous authentications (when sucessfull) you need to clear the browser cache before you test with a different account.
+
+You can delete the cache in your projects when you delete this project folder `Saved/webache`.
+Sadly you have to shut down the editor to this.
+
 ## Modules Setup
 
 As we are trying to use the plugins content through C++ we have to added it as a dependency.

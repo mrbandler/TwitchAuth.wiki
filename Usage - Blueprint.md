@@ -6,6 +6,13 @@ To access the content you just have to enable *Show Plugin Content* in the Conte
 
 ![PluginContent](https://raw.githubusercontent.com/wiki/mrbandler/TwitchAuth/images/usage/PluginContent.png)
 
+## Browser Cache
+
+While testing and implementing your Twitch authentication within your game you are likely to test with different Twitch accounts, as the web browser used within UE4 autmatically caches the previous authentications (when sucessfull) you need to clear the browser cache before you test with a different account.
+
+You can delete the cache in your projects when you delete this project folder `Saved/webache`.
+Sadly you have to shut down the editor to this.
+
 ## In-Game Web Browser Setup
 
 To use the plugin we need a web browser to display the Twitch authentication page.
