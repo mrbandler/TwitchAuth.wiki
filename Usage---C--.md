@@ -39,7 +39,7 @@ Now that we have a new *Actor Class* we can add the `TwitchAuthComponent` to it.
 
 ### Twitch Auth Component Events
 
-Before we start implementing the actual code let's create go over the events that the component provides for us.
+Before we start implementing the actual code let's go over the events that the component provides for us.
 As we are dealing with HTTP requests to the Twitch REST API we need callback events when we trigger an action on the component.
 
 #### On User Authenticated
