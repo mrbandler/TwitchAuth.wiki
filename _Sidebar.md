@@ -5,4 +5,4 @@
   * Usage
     * [Twitch Developer Account](./Usage---Twitch-Developer-Account)
     * [Blueprint](./Usage---Blueprint)
-    * [C++](./Usage---Cpp)
+    * [C++](./Usage---C++)
